@@ -1,0 +1,4 @@
+interface:
+  display_name: "ChatGPT MCP App Builder"
+  short_description: "Build and publish ChatGPT MCP apps"
+  default_prompt: "Use $chatgpt-mcp-app-builder to build, deploy, and publish a ChatGPT MCP app with OAuth write tools."
